@@ -1,0 +1,1117 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monster Energy — Flavor &amp; Price Storefront</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="fe856f7543548ff7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#B0F331',
+        'on-primary': '#233600',
+        'primary-container': '#95D600',
+        'on-primary-container': '#1F2E00',
+        'secondary': '#FFB86C',
+        'on-secondary': '#492900',
+        'secondary-container': '#ED9000',
+        'on-secondary-container': '#2C1600',
+        'tertiary': '#FFD4DD',
+        'on-tertiary': '#65002E',
+        'tertiary-container': '#FF4D8D',
+        'on-tertiary-container': '#2B0012',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'background': '#111411',
+        'on-background': '#E1E3DE',
+        'surface': '#111411',
+        'surface-container-lowest': '#0C0F0C',
+        'surface-container-low': '#191C19',
+        'surface-container': '#1D201D',
+        'surface-container-high': '#282B27',
+        'surface-container-highest': '#333632',
+        'on-surface': '#E1E3DE',
+        'on-surface-variant': '#C2CAAF',
+        'outline': '#8C947B',
+        'outline-variant': '#3A3F36',
+        'flavor-og': '#95D600',
+        'on-flavor-og': '#121F00',
+        'flavor-ultra': '#E2E8F0',
+        'on-flavor-ultra': '#111411',
+        'flavor-mango': '#FF9E1B',
+        'on-flavor-mango': '#2C1600',
+        'flavor-pipeline': '#FF4D8D',
+        'on-flavor-pipeline': '#2B0012',
+        'flavor-violet': '#B57BFF',
+        'on-flavor-violet': '#1E0836',
+        'flavor-blue': '#22D3EE',
+        'on-flavor-blue': '#082026',
+        'flavor-rehab': '#FACC15',
+        'on-flavor-rehab': '#241C00',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Chakra Petch"', 'sans-serif'],
+        'headline': ['"Chakra Petch"', 'sans-serif'],
+        'title': ['"Chakra Petch"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-price': ['22px', { lineHeight: '26px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-30 bg-surface-container-lowest border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-lg">
+          <a href="#top" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+            <span class="w-3 h-7 bg-primary rounded-sm inline-block" aria-hidden="true"></span>
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg uppercase tracking-wider text-on-surface">Monster Energy</span>
+          </a>
+          <nav class="hidden md:flex items-center gap-gutter-lg" aria-label="Primary navigation">
+            <a href="#flavors" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Flavors</span>
+            </a>
+            <a href="#price-matrix" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Price Matrix</span>
+            </a>
+            <a href="#drops" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Drops</span>
+            </a>
+          </nav>
+        </div>
+
+        <div class="flex items-center gap-gutter-md">
+          <span data-design-text-token="mono-sm" class="hidden sm:inline-block font-mono text-mono-sm text-on-surface-variant">16 FL OZ CANS</span>
+          <button id="open-cart-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm bg-surface-container-high text-on-surface border border-outline-variant rounded font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+            <span data-design-text-token="label-lg">Cart</span>
+            <span id="cart-count-badge" data-design-text-token="mono-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-mono text-mono-sm tabular-nums">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+      <!-- Flavor-Reactive Hero Stage -->
+      <section class="border-b border-outline-variant bg-surface-container-lowest">
+        <div class="max-w-7xl mx-auto px-page-margin py-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <!-- Left: Flavor Details, Pack Size Price Switcher & CTA -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex items-center gap-gutter-sm flex-wrap">
+              <span id="hero-lineup-badge" data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-sm bg-flavor-og text-on-flavor-og font-label text-label-sm uppercase tracking-wider">Flagship Classic</span>
+              <span id="hero-cal-badge" data-design-text-token="mono-sm" class="px-gutter-sm py-gutter-xs rounded-sm bg-surface-container text-on-surface-variant border border-outline-variant font-mono text-mono-sm tabular-nums">210 CAL · 54G SUGAR</span>
+              <span id="hero-caff-badge" data-design-text-token="mono-sm" class="px-gutter-sm py-gutter-xs rounded-sm bg-surface-container text-on-surface-variant border border-outline-variant font-mono text-mono-sm tabular-nums">160MG CAFFEINE</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <h1 id="hero-title" data-design-text-token="display-lg" class="font-headline text-display-lg uppercase text-on-surface text-balance">Original Green</h1>
+              <p id="hero-desc" data-design-text-token="body-lg" class="text-body-lg text-on-surface-variant max-w-prose text-pretty">
+                The signature Monster Energy formula with a smooth sweet-and-salty citrus punch, Taurine, Ginseng, and B-vitamins.
+              </p>
+            </div>
+
+            <!-- Interactive Flavor Color Swatches -->
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-on-surface-variant">Select Flavor Color</span>
+              <div id="hero-swatch-row" class="flex flex-wrap items-center gap-gutter-sm">
+                <!-- Populated & wired by JS -->
+              </div>
+            </div>
+
+            <!-- Live Pack-Size Pricing Card -->
+            <div id="hero-price-card" class="bg-surface-container border-2 border-flavor-og rounded-md p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Choose Pack Size</span>
+                  <div class="flex items-center gap-gutter-sm" role="group" aria-label="Pack size selector">
+                    <button type="button" data-pack="1" class="hero-pack-btn px-gutter-md py-gutter-xs rounded-full font-label text-label-sm uppercase border border-outline-variant bg-surface-container-high text-on-surface transition-colors duration-state-change">
+                      <span data-design-text-token="label-sm">1-Can</span>
+                    </button>
+                    <button type="button" data-pack="4" class="hero-pack-btn px-gutter-md py-gutter-xs rounded-full font-label text-label-sm uppercase border border-outline-variant bg-surface-container-high text-on-surface transition-colors duration-state-change">
+                      <span data-design-text-token="label-sm">4-Pack</span>
+                    </button>
+                    <button type="button" data-pack="24" class="hero-pack-btn px-gutter-md py-gutter-xs rounded-full font-label text-label-sm uppercase bg-flavor-og text-on-flavor-og transition-colors duration-state-change">
+                      <span data-design-text-token="label-sm">24-Pack Case</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="flex items-baseline gap-gutter-sm">
+                  <span id="hero-price" data-design-text-token="mono-price" class="font-mono text-mono-price text-flavor-og tabular-nums">$43.98</span>
+                  <span id="hero-unit-price" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">($1.83 / can)</span>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-sm border-t border-outline-variant">
+                <span id="hero-savings-note" data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Save 34% per can vs. single retail</span>
+                <button id="hero-add-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-flavor-og text-on-flavor-og rounded font-label text-label-lg uppercase tracking-wider transition-opacity duration-state-change hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                  <span data-design-text-token="label-lg">Add 24-Pack to Cart</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Interactive 3D 360° Can Showcase -->
+          <div class="lg:col-span-5">
+            <div id="hero-can-frame" class="relative bg-surface-container border border-outline-variant rounded-md overflow-hidden p-gutter-lg flex flex-col items-center justify-center">
+              <div id="hero-can-bar" class="w-full h-1.5 bg-flavor-og rounded-sm mb-gutter-md transition-colors duration-state-change"></div>
+              <div class="w-full max-w-sm aspect-[3/4] rounded-md overflow-hidden bg-surface-container-lowest relative flex items-center justify-center select-none">
+                <canvas id="hero-can-3d" width="380" height="480" aria-label="Interactive 3D 360-degree rotating Monster Energy can" class="w-full h-full cursor-grab active:cursor-grabbing touch-none"></canvas>
+                <div class="absolute top-gutter-sm left-gutter-sm flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant">
+                  <span class="material-symbols-outlined text-label-sm text-primary" aria-hidden="true">360</span>
+                  <span id="hero-angle-readout" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">0°</span>
+                </div>
+                <button id="hero-spin-toggle" type="button" aria-label="Pause 360 rotation" class="absolute top-gutter-sm right-gutter-sm inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface hover:border-primary transition-colors duration-state-change">
+                  <span id="hero-spin-icon" class="material-symbols-outlined text-label-sm" aria-hidden="true">pause</span>
+                  <span id="hero-spin-label" data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Auto</span>
+                </button>
+                <div class="pointer-events-none absolute bottom-gutter-sm left-1/2 -translate-x-1/2 px-gutter-sm py-gutter-xs rounded-full bg-surface-container border border-outline-variant">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant whitespace-nowrap">Drag to spin 360°</span>
+                </div>
+              </div>
+              <div class="w-full flex items-center justify-between pt-gutter-md mt-gutter-md border-t border-outline-variant">
+                <span id="hero-can-code" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">SKU: MNST-OG-16OZ</span>
+                <span id="hero-color-label" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-flavor-og">Acid Green Edition</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Flavor Lineup Grid -->
+      <section id="flavors" class="max-w-7xl mx-auto px-page-margin py-section flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg uppercase text-on-surface">Shop All Flavors &amp; Colors</h2>
+            <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Each flavor carries its own signature color and transparent 1-can, 4-pack, and 24-pack pricing.</p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter by lineup">
+            <button type="button" data-filter="all" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="true" class="filter-chip px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm uppercase tracking-wider transition-colors duration-state-change">
+              <span data-design-text-token="label-sm">All (6)</span>
+            </button>
+            <button type="button" data-filter="Classic" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip px-gutter-md py-gutter-xs rounded-full bg-surface-container text-on-surface border border-outline-variant font-label text-label-sm uppercase tracking-wider transition-colors duration-state-change hover:border-primary">
+              <span data-design-text-token="label-sm">Classics</span>
+            </button>
+            <button type="button" data-filter="Ultra" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip px-gutter-md py-gutter-xs rounded-full bg-surface-container text-on-surface border border-outline-variant font-label text-label-sm uppercase tracking-wider transition-colors duration-state-change hover:border-primary">
+              <span data-design-text-token="label-sm">Ultra Zero</span>
+            </button>
+            <button type="button" data-filter="Juice" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip px-gutter-md py-gutter-xs rounded-full bg-surface-container text-on-surface border border-outline-variant font-label text-label-sm uppercase tracking-wider transition-colors duration-state-change hover:border-primary">
+              <span data-design-text-token="label-sm">Juice &amp; Punch</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 3-Column Equal Height Product Grid -->
+        <div id="flavor-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Populated by JS from canonical flavor data -->
+        </div>
+      </section>
+
+      <!-- Horizontal Flavor Price & Nutrition Matrix -->
+      <section id="price-matrix" class="max-w-7xl mx-auto px-page-margin pb-section flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg uppercase text-on-surface">Flavor Price &amp; Nutrition Matrix</h2>
+          <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Compare single-can, 4-pack, and 24-pack case pricing alongside sugar and calorie counts.</p>
+        </div>
+
+        <div class="w-full overflow-x-auto">
+          <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full bg-surface-container border border-outline-variant rounded-md overflow-hidden">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-surface-container-high border-b border-outline-variant">
+                <tr>
+                  <th scope="col" class="px-gutter-md py-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Flavor &amp; Color</span>
+                  </th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Lineup</span>
+                  </th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">1-Can (16 oz)</span>
+                  </th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">4-Pack</span>
+                  </th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">24-Pack Case</span>
+                  </th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Sugar / Cal</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody id="matrix-tbody" class="divide-y divide-outline-variant">
+                <!-- Populated by JS -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Brand & Variety Drop Banner -->
+      <section id="drops" class="max-w-7xl mx-auto px-page-margin pb-section">
+        <div class="bg-surface-container border border-outline-variant rounded-md p-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-center">
+          <div class="md:col-span-8 flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-primary">Mixed Variety Drop</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg uppercase text-on-surface">Build Your 24-Can Variety Case</h2>
+            <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant max-w-prose">
+              Mix Ultra Zero-Sugar, Mango Loco, and Original Green in one 24-pack case for $46.98 ($1.96/can) with free cold-pack shipping.
+            </p>
+          </div>
+          <div class="md:col-span-4 flex md:justify-end">
+            <button id="add-variety-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm bg-primary text-on-primary rounded font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span data-design-text-token="label-lg">Add Variety Case</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-outline-variant bg-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+        <span data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Monster Energy Storefront · 16 fl oz Cold-Shipped Direct</span>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-outline">PRICES IN USD · 160MG CAFFEINE / CAN</span>
+      </div>
+    </footer>
+
+    <!-- Slide-Over Cart Drawer -->
+    <div id="cart-backdrop" class="fixed inset-0 z-40 bg-surface-container-lowest opacity-80" hidden></div>
+    <aside id="cart-drawer" class="fixed top-0 right-0 z-50 w-full max-w-md min-h-screen bg-surface-container border-l border-outline-variant flex flex-col justify-between p-gutter-lg" hidden aria-label="Shopping Cart">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between pb-gutter-md border-b border-outline-variant">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md uppercase text-on-surface">Your Case Cart</h2>
+          <button id="close-cart-btn" type="button" aria-label="Close cart" class="inline-flex items-center justify-center w-10 h-10 bg-surface-container-high text-on-surface border border-outline-variant rounded hover:border-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <div id="cart-items" class="flex flex-col gap-gutter-md">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <div class="pt-gutter-md border-t border-outline-variant flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface-variant">Subtotal</span>
+          <span id="cart-subtotal" data-design-text-token="mono-price" class="font-mono text-mono-price text-primary tabular-nums">$0.00</span>
+        </div>
+        <button id="checkout-btn" type="button" class="w-full py-gutter-sm bg-primary text-on-primary rounded font-label text-label-lg uppercase tracking-wider hover:bg-primary-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Proceed to Checkout</span>
+        </button>
+      </div>
+    </aside>
+
+  </div>
+
+  <script data-stitch-original-script="c739cf69a36c932c===../../images/can_og_green.jpg|||b1fa547ac956d394===../../images/can_zero_ultra.jpg|||7ea9186614cae470===../../images/can_mango_loco.jpg|||adb183ff0533b753===../../images/can_pipeline_punch.jpg|||9a7dfc0d73d0580c===../../images/can_ultra_violet.jpg|||8cff426c6170d8e3===../../images/can_ultra_blue.jpg">
+    (function () {
+      const FLAVORS = [
+        {
+          id: 'og',
+          name: 'Original Green',
+          lineup: 'Classic',
+          badge: 'Flagship Classic',
+          colorName: 'Acid Green Edition',
+          bgClass: 'bg-flavor-og',
+          textClass: 'text-flavor-og',
+          onClass: 'text-on-flavor-og',
+          borderClass: 'border-flavor-og',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrAti4HPBHAf-CkBqZLS3Ch6LLUbqcYAHVGqRlNtp6L-L6PSpZuUmm8s5LIL4s0b8E-zd5BXLsuaI-7OZ461NptfQtts8eUVnEYlVXfgAICHFPofylWfedOz1JlTxQkppXk1v2743cBvLxwxMNX9jMb3WT_ZN4x6jsQgJ_qldfNZTjBPQUjUulQL7a1crtiERrrithrYbBlhLS64leRCaf7rVeF_nZ_O8H0Mcg-v9uiJm3gX9VU',
+          sku: 'MNST-OG-16OZ',
+          calories: '210 CAL',
+          sugar: '54G SUGAR',
+          caffeine: '160MG CAFFEINE',
+          desc: 'The signature Monster Energy formula with a smooth sweet-and-salty citrus punch, Taurine, Ginseng, and B-vitamins.',
+          prices: { 1: 2.79, 4: 9.49, 24: 43.98 }
+        },
+        {
+          id: 'ultra',
+          name: 'Zero Ultra',
+          lineup: 'Ultra',
+          badge: 'Zero Sugar',
+          colorName: 'Glacier White Edition',
+          bgClass: 'bg-flavor-ultra',
+          textClass: 'text-flavor-ultra',
+          onClass: 'text-on-flavor-ultra',
+          borderClass: 'border-flavor-ultra',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrBeUyJyQyAj0Px9CnoB7HeL81_8dqGx3qqEhVg9VU-inXsn6VujJl1rnHhvIS-hhF26Gzj3ohaCGzZI9qc7z2HEzdssp2BNr_c7muIO8POkMMWFhFEIeobf9J0bxdjIw5wHD5gJzIK7VdnYT9FWiechcpXlyiX0uiwjwN58hnXGXW9jBN6UUwYdqmGb9xmqiGDi0aqOyW4f-NwrhBW8c_hKf7NQFlrZHB8qX0cLHJXrIT-bOnKAVKSj',
+          sku: 'MNST-ULTRA-16OZ',
+          calories: '10 CAL',
+          sugar: '0G SUGAR',
+          caffeine: '150MG CAFFEINE',
+          desc: 'Light, crisp citrus flavor with zero sugar and 10 calories—full Monster Energy blend in the iconic white can.',
+          prices: { 1: 2.79, 4: 9.49, 24: 45.98 }
+        },
+        {
+          id: 'mango',
+          name: 'Mango Loco',
+          lineup: 'Juice',
+          badge: 'Juice Blend',
+          colorName: 'Sunset Mango Edition',
+          bgClass: 'bg-flavor-mango',
+          textClass: 'text-flavor-mango',
+          onClass: 'text-on-flavor-mango',
+          borderClass: 'border-flavor-mango',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrCSxFKmGUqqLsOE45IbLxQ3fJmhU10WJM2jCeH3ehdERyEjj8D8CgXdeZC7eUu4e182wwdbZFdRqi6-mVDcTSDtbNuDTtMwfThBoD6I0hJThYORx4dZ9grllQbm_knTi7aYHrd3EXFIHazn17dsOkpM2we2Yqzh9h1SQm1D953QnINXKIHmT1xl-tw4eE46OUsrjpSYsA5PYoAIZGpg8gQP5B46-BO1eCsXUL10D_sfMwqvkmCVQbz7',
+          sku: 'MNST-MANGO-16OZ',
+          calories: '170 CAL',
+          sugar: '39G SUGAR',
+          caffeine: '160MG CAFFEINE',
+          desc: 'Exotic mango nectar, passionfruit, and guava juice blended with full-throttle Monster Energy.',
+          prices: { 1: 2.89, 4: 9.99, 24: 44.98 }
+        },
+        {
+          id: 'pipeline',
+          name: 'Pipeline Punch',
+          lineup: 'Juice',
+          badge: 'Tropical Punch',
+          colorName: 'Guava Pink Edition',
+          bgClass: 'bg-flavor-pipeline',
+          textClass: 'text-flavor-pipeline',
+          onClass: 'text-on-flavor-pipeline',
+          borderClass: 'border-flavor-pipeline',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrD3SJ39_EcsmKtC18WTCj1vUebDZGF8OUZ6WmeWXywAaxCYarB7ssIm35KeBLmA6Pxsir5xqiz4mzTOL27Bv2hTEIl1sdx-ZchbZDgtSOMd1SiEgbi2Up6K8ZDjaonWSVpkcp9psqxKgroFez1IjZc3f9KWxEKpR-q3jby3YbFKp-I9Nu9q2BfRpfW17Re0r2ei95cV0rHM9ne9K_KeRAKD4-eUjqW0QWUQCzJ73tPmyV0duz2ItwjmAPWkMw',
+          sku: 'MNST-PIPE-16OZ',
+          calories: '160 CAL',
+          sugar: '37G SUGAR',
+          caffeine: '160MG CAFFEINE',
+          desc: 'Hawaiian passionfruit, orange, and pink guava juice crafted for bright tropical energy.',
+          prices: { 1: 2.89, 4: 9.99, 24: 44.98 }
+        },
+        {
+          id: 'violet',
+          name: 'Ultra Violet',
+          lineup: 'Ultra',
+          badge: 'Zero Sugar',
+          colorName: 'Electric Grape Edition',
+          bgClass: 'bg-flavor-violet',
+          textClass: 'text-flavor-violet',
+          onClass: 'text-on-flavor-violet',
+          borderClass: 'border-flavor-violet',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrDqqXoWx6rulb9GKKHw2ASFqTHlDK7mwgRh0LLlhCnMfpjRxwhZDJyujxZxg6hdhUeeB79q3n_NNRjz7UZ4yqbeAY6NnskLJMkzIZU3bnQRTA1c1Vgk_9alrkF7Jiv9WkMS5nR1TTe3qvICzRwDDnCr_uOxAkZMfDpWi2m-X-kGHyOBjnLxSAyrFE-CXyxTHBbHPoiUeMAaVD7i-_M-TWVxsMlZJkUmz-Ee0QhulNljGIWVe0jI-cpln5o',
+          sku: 'MNST-VIOLET-16OZ',
+          calories: '10 CAL',
+          sugar: '0G SUGAR',
+          caffeine: '150MG CAFFEINE',
+          desc: 'Crisp, sweet-tart pixie grape flavor with zero sugar and a clean finish.',
+          prices: { 1: 2.79, 4: 9.49, 24: 45.98 }
+        },
+        {
+          id: 'blue',
+          name: 'Ultra Blue Hawaiian',
+          lineup: 'Ultra',
+          badge: 'Zero Sugar',
+          colorName: 'Cyan Surge Edition',
+          bgClass: 'bg-flavor-blue',
+          textClass: 'text-flavor-blue',
+          onClass: 'text-on-flavor-blue',
+          borderClass: 'border-flavor-blue',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrB-SeYKReYPk1KyfeeZC_eHR-ENAF2DabwBJXYD-aeFck6G4Mq1HMLAmfpbBcExasM9WSSNozCV0bYKlh1h6meRJkX4XLvkDp8PUM_7Kb437Mqgb2OECg0aufm_VwsZCPB3CrzMD1aG4xnTOjdMGWbo25eNOeGXjsmUZ_SfSZ0119oxKkWAiUE-oZvD9npWcK2i76jhFw-8p9ydsaYXiTGGaouMrAFug5rSBPLuEzVws_OK2c8BPj4B',
+          sku: 'MNST-BLUE-16OZ',
+          calories: '10 CAL',
+          sugar: '0G SUGAR',
+          caffeine: '150MG CAFFEINE',
+          desc: 'Refreshing island pineapple and blue citrus blend with zero sugar and zero crash.',
+          prices: { 1: 2.79, 4: 9.49, 24: 45.98 }
+        }
+      ];
+
+      let activeFlavorId = 'og';
+      let activePack = 24;
+      let activeFilter = 'all';
+      const cart = [];
+
+      const heroTitle = document.getElementById('hero-title');
+      const heroDesc = document.getElementById('hero-desc');
+      const heroLineupBadge = document.getElementById('hero-lineup-badge');
+      const heroCalBadge = document.getElementById('hero-cal-badge');
+      const heroCaffBadge = document.getElementById('hero-caff-badge');
+      const heroPriceCard = document.getElementById('hero-price-card');
+      const heroPrice = document.getElementById('hero-price');
+      const heroUnitPrice = document.getElementById('hero-unit-price');
+      const heroSavings = document.getElementById('hero-savings-note');
+      const heroAddBtn = document.getElementById('hero-add-btn');
+      const heroCanBar = document.getElementById('hero-can-bar');
+      const heroCanCode = document.getElementById('hero-can-code');
+      const heroColorLabel = document.getElementById('hero-color-label');
+      const swatchRow = document.getElementById('hero-swatch-row');
+      const flavorGrid = document.getElementById('flavor-grid');
+      const matrixTbody = document.getElementById('matrix-tbody');
+
+      const FLAVOR_HEX = {
+        og: { accent: '#95D600', body: '#121512', onAccent: '#121F00' },
+        ultra: { accent: '#E2E8F0', body: '#CBD5E1', onAccent: '#111411' },
+        mango: { accent: '#FF9E1B', body: '#1E1A16', onAccent: '#2C1600' },
+        pipeline: { accent: '#FF4D8D', body: '#24141C', onAccent: '#2B0012' },
+        violet: { accent: '#B57BFF', body: '#1C1426', onAccent: '#1E0836' },
+        blue: { accent: '#22D3EE', body: '#102026', onAccent: '#082026' }
+      };
+
+      const can3D = (function create3DCan() {
+        const canvas = document.getElementById('hero-can-3d');
+        const ctx = canvas.getContext('2d');
+        const readout = document.getElementById('hero-angle-readout');
+        const spinBtn = document.getElementById('hero-spin-toggle');
+        const spinIcon = document.getElementById('hero-spin-icon');
+        const spinLabel = document.getElementById('hero-spin-label');
+
+        const tex = document.createElement('canvas');
+        tex.width = 1024;
+        tex.height = 512;
+        const tctx = tex.getContext('2d');
+
+        let angle = 0.35;
+        let velocity = 0.012;
+        let autoSpin = true;
+        let dragging = false;
+        let lastX = 0;
+        let currentFlavor = FLAVORS[0];
+
+        function buildTexture(f) {
+          const pal = FLAVOR_HEX[f.id] || FLAVOR_HEX.og;
+          const W = tex.width;
+          const H = tex.height;
+
+          // Base metallic wrap
+          const bg = tctx.createLinearGradient(0, 0, W, H);
+          bg.addColorStop(0, pal.body);
+          bg.addColorStop(0.5, '#191C19');
+          bg.addColorStop(1, pal.body);
+          tctx.fillStyle = bg;
+          tctx.fillRect(0, 0, W, H);
+
+          // Subtle diagonal carbon ribs
+          tctx.strokeStyle = 'rgba(255,255,255,0.035)';
+          tctx.lineWidth = 4;
+          for (let x = -H; x < W + H; x += 28) {
+            tctx.beginPath();
+            tctx.moveTo(x, 0);
+            tctx.lineTo(x + H * 0.5, H);
+            tctx.stroke();
+          }
+
+          // Top & bottom accent bands
+          tctx.fillStyle = pal.accent;
+          tctx.fillRect(0, 0, W, 14);
+          tctx.fillRect(0, H - 14, W, 14);
+
+          // FRONT FACE (centered at x = 256)
+          const fx = 256;
+          // Triple claw emblem
+          tctx.save();
+          tctx.fillStyle = pal.accent;
+          [-34, 0, 34].forEach((ox, idx) => {
+            tctx.beginPath();
+            tctx.moveTo(fx + ox - 10, 92 + idx * 4);
+            tctx.lineTo(fx + ox + 10, 86 + idx * 4);
+            tctx.lineTo(fx + ox + 4, 245 - idx * 5);
+            tctx.lineTo(fx + ox - 8, 250 - idx * 5);
+            tctx.closePath();
+            tctx.fill();
+          });
+          tctx.restore();
+
+          // Brand & flavor title on front
+          const isLightBody = f.id === 'ultra';
+          tctx.fillStyle = isLightBody ? '#111411' : '#FFFFFF';
+          tctx.font = '700 44px "Chakra Petch", sans-serif';
+          tctx.textAlign = 'center';
+          tctx.fillText('MONSTER', fx, 310);
+
+          tctx.fillStyle = pal.accent === '#E2E8F0' ? '#111411' : pal.accent;
+          tctx.font = '700 28px "Chakra Petch", sans-serif';
+          tctx.fillText(f.name.toUpperCase(), fx, 352);
+
+          tctx.fillStyle = isLightBody ? '#333632' : '#C2CAAF';
+          tctx.font = '600 18px "Space Mono", monospace';
+          tctx.fillText('ENERGY · 16 FL OZ', fx, 392);
+
+          // Price pill stamp on front lower wrap
+          tctx.fillStyle = pal.accent;
+          tctx.fillRect(fx - 76, 422, 152, 36);
+          tctx.fillStyle = pal.onAccent;
+          tctx.font = '700 20px "Space Mono", monospace';
+          tctx.fillText(`$${f.prices[1].toFixed(2)} / CAN`, fx, 447);
+
+          // BACK FACE (centered at x = 768)
+          const bx = 768;
+          tctx.fillStyle = 'rgba(12, 15, 12, 0.88)';
+          tctx.fillRect(bx - 130, 68, 260, 350);
+          tctx.strokeStyle = pal.accent;
+          tctx.lineWidth = 3;
+          tctx.strokeRect(bx - 130, 68, 260, 350);
+
+          tctx.fillStyle = '#FFFFFF';
+          tctx.textAlign = 'left';
+          tctx.font = '700 26px "Chakra Petch", sans-serif';
+          tctx.fillText('NUTRITION FACTS', bx - 110, 110);
+
+          tctx.fillStyle = pal.accent;
+          tctx.fillRect(bx - 110, 124, 220, 4);
+
+          tctx.fillStyle = '#E1E3DE';
+          tctx.font = '400 18px "Space Mono", monospace';
+          tctx.fillText(`SERVING: 1 CAN (16 OZ)`, bx - 110, 158);
+          tctx.fillText(`CALORIES: ${f.calories.replace(' CAL', '')}`, bx - 110, 194);
+          tctx.fillText(`SUGARS: ${f.sugar.replace(' SUGAR', '')}`, bx - 110, 230);
+          tctx.fillText(`CAFFEINE: ${f.caffeine.replace(' CAFFEINE', '')}`, bx - 110, 266);
+          tctx.fillText('TAURINE + B-VITAMINS', bx - 110, 302);
+
+          // Barcode on back
+          tctx.fillStyle = '#FFFFFF';
+          tctx.fillRect(bx - 90, 332, 180, 56);
+          tctx.fillStyle = '#111411';
+          for (let i = 0; i < 36; i++) {
+            const w = (i % 3 === 0) ? 4 : 2;
+            tctx.fillRect(bx - 80 + i * 4.5, 340, w, 40);
+          }
+
+          // Side vertical tagline (x = 512)
+          tctx.save();
+          tctx.translate(512, 256);
+          tctx.rotate(-Math.PI / 2);
+          tctx.fillStyle = pal.accent;
+          tctx.textAlign = 'center';
+          tctx.font = '700 24px "Chakra Petch", sans-serif';
+          tctx.fillText('UNLEASH THE BEAST', 0, 8);
+          tctx.restore();
+        }
+
+        function drawFrame() {
+          const W = canvas.width;
+          const H = canvas.height;
+          const pal = FLAVOR_HEX[currentFlavor.id] || FLAVOR_HEX.og;
+
+          ctx.clearRect(0, 0, W, H);
+
+          // Studio radial glow in flavor color
+          const glow = ctx.createRadialGradient(W / 2, H / 2, 20, W / 2, H / 2, 210);
+          glow.addColorStop(0, pal.accent + '44');
+          glow.addColorStop(0.6, pal.accent + '14');
+          glow.addColorStop(1, 'rgba(12,15,12,0)');
+          ctx.fillStyle = glow;
+          ctx.fillRect(0, 0, W, H);
+
+          // Ground shadow
+          ctx.fillStyle = 'rgba(0,0,0,0.55)';
+          ctx.beginPath();
+          ctx.ellipse(W / 2, H - 36, 95, 16, 0, 0, Math.PI * 2);
+          ctx.fill();
+
+          const cx = W / 2;
+          const bodyTop = 98;
+          const bodyH = 310;
+          const radius = 88;
+          const curve = 14;
+
+          // Draw cylindrical body via 96 vertical slices
+          const slices = 96;
+          for (let i = 0; i < slices; i++) {
+            const t0 = -Math.PI / 2 + (i / slices) * Math.PI;
+            const t1 = -Math.PI / 2 + ((i + 1) / slices) * Math.PI;
+            const x0 = cx + Math.sin(t0) * radius;
+            const x1 = cx + Math.sin(t1) * radius;
+            const w = Math.max(1.5, x1 - x0 + 0.6);
+
+            const u = (((t0 + angle) / (Math.PI * 2)) % 1 + 1) % 1;
+            const sx = u * tex.width;
+            const sw = Math.max(2, tex.width / (slices * 2));
+
+            const yOffset = Math.cos((t0 + t1) / 2) * curve;
+            ctx.drawImage(
+              tex,
+              sx, 0, sw, tex.height,
+              x0, bodyTop + yOffset, w, bodyH
+            );
+
+            // Cylindrical shading + specular highlight
+            const normX = Math.sin((t0 + t1) / 2);
+            const shade = Math.max(0, -normX * 0.48 + (1 - Math.cos((t0 + t1) / 2)) * 0.25);
+            if (shade > 0) {
+              ctx.fillStyle = `rgba(0,0,0,${shade.toFixed(3)})`;
+              ctx.fillRect(x0, bodyTop + yOffset, w, bodyH);
+            }
+            const spec = Math.exp(-Math.pow((normX + 0.35) * 4.5, 2)) * 0.32;
+            if (spec > 0.02) {
+              ctx.fillStyle = `rgba(255,255,255,${spec.toFixed(3)})`;
+              ctx.fillRect(x0, bodyTop + yOffset, w, bodyH);
+            }
+          }
+
+          // Top aluminum shoulder + rim
+          const neckGrad = ctx.createLinearGradient(cx - radius, 0, cx + radius, 0);
+          neckGrad.addColorStop(0, '#64748B');
+          neckGrad.addColorStop(0.32, '#F1F5F9');
+          neckGrad.addColorStop(0.65, '#94A3B8');
+          neckGrad.addColorStop(1, '#475569');
+
+          ctx.fillStyle = neckGrad;
+          ctx.beginPath();
+          ctx.moveTo(cx - radius, bodyTop);
+          ctx.quadraticCurveTo(cx, bodyTop + curve, cx + radius, bodyTop);
+          ctx.lineTo(cx + radius * 0.86, bodyTop - 26);
+          ctx.quadraticCurveTo(cx, bodyTop - 16, cx - radius * 0.86, bodyTop - 26);
+          ctx.closePath();
+          ctx.fill();
+
+          // Top lid ellipse
+          ctx.fillStyle = '#CBD5E1';
+          ctx.beginPath();
+          ctx.ellipse(cx, bodyTop - 26, radius * 0.86, 13, 0, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.strokeStyle = '#F8FAFC';
+          ctx.lineWidth = 2;
+          ctx.stroke();
+
+          // Inner recessed lid + rotating 3D pull-tab
+          ctx.fillStyle = '#64748B';
+          ctx.beginPath();
+          ctx.ellipse(cx, bodyTop - 26, radius * 0.72, 9, 0, 0, Math.PI * 2);
+          ctx.fill();
+
+          const tabX = cx + Math.sin(angle) * 26;
+          const tabY = bodyTop - 26 + Math.cos(angle) * 4;
+          ctx.fillStyle = '#E2E8F0';
+          ctx.beginPath();
+          ctx.ellipse(tabX, tabY, 14, 5, angle * 0.2, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.strokeStyle = '#334155';
+          ctx.lineWidth = 1.5;
+          ctx.stroke();
+
+          // Bottom aluminum base
+          ctx.fillStyle = neckGrad;
+          ctx.beginPath();
+          ctx.moveTo(cx - radius, bodyTop + bodyH);
+          ctx.quadraticCurveTo(cx, bodyTop + bodyH + curve, cx + radius, bodyTop + bodyH);
+          ctx.lineTo(cx + radius * 0.84, bodyTop + bodyH + 18);
+          ctx.quadraticCurveTo(cx, bodyTop + bodyH + 28, cx - radius * 0.84, bodyTop + bodyH + 18);
+          ctx.closePath();
+          ctx.fill();
+
+          const deg = Math.round((((angle % (Math.PI * 2)) + Math.PI * 2) % (Math.PI * 2)) * (180 / Math.PI));
+          readout.textContent = `${deg}°`;
+        }
+
+        function tick() {
+          if (!dragging) {
+            if (autoSpin) {
+              angle += 0.015;
+            } else if (Math.abs(velocity) > 0.0005) {
+              angle += velocity;
+              velocity *= 0.94;
+            }
+          }
+          drawFrame();
+          requestAnimationFrame(tick);
+        }
+
+        canvas.addEventListener('pointerdown', (e) => {
+          dragging = true;
+          lastX = e.clientX;
+          velocity = 0;
+          canvas.setPointerCapture(e.pointerId);
+        });
+        canvas.addEventListener('pointermove', (e) => {
+          if (!dragging) return;
+          const dx = e.clientX - lastX;
+          lastX = e.clientX;
+          velocity = dx * 0.015;
+          angle += velocity;
+        });
+        canvas.addEventListener('pointerup', () => { dragging = false; });
+        canvas.addEventListener('pointercancel', () => { dragging = false; });
+
+        spinBtn.addEventListener('click', () => {
+          autoSpin = !autoSpin;
+          spinIcon.textContent = autoSpin ? 'pause' : 'play_arrow';
+          spinLabel.textContent = autoSpin ? 'Auto' : 'Paused';
+        });
+
+        buildTexture(currentFlavor);
+        requestAnimationFrame(tick);
+
+        return {
+          setFlavor(f) {
+            currentFlavor = f;
+            buildTexture(f);
+          }
+        };
+      })();
+
+      function getFlavor(id) {
+        return FLAVORS.find(f => f.id === id) || FLAVORS[0];
+      }
+
+      function renderHero() {
+        const f = getFlavor(activeFlavorId);
+        const price = f.prices[activePack];
+        const unit = (price / activePack).toFixed(2);
+
+        heroTitle.textContent = f.name;
+        heroDesc.textContent = f.desc;
+        heroLineupBadge.textContent = f.badge;
+        heroLineupBadge.className = `px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm uppercase tracking-wider ${f.bgClass} ${f.onClass}`;
+        heroCalBadge.textContent = `${f.calories} · ${f.sugar}`;
+        heroCaffBadge.textContent = f.caffeine;
+
+        heroPriceCard.className = `bg-surface-container border-2 ${f.borderClass} rounded-md p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change`;
+        heroPrice.textContent = `$${price.toFixed(2)}`;
+        heroPrice.className = `font-mono text-mono-price ${f.textClass} tabular-nums`;
+        heroUnitPrice.textContent = `($${unit} / can)`;
+
+        if (activePack === 24) {
+          const singleTotal = f.prices[1] * 24;
+          const pct = Math.round(((singleTotal - price) / singleTotal) * 100);
+          heroSavings.textContent = `Save ${pct}% per can vs. single retail`;
+        } else if (activePack === 4) {
+          heroSavings.textContent = '4-Pack grab-and-go bundle pricing';
+        } else {
+          heroSavings.textContent = 'Single 16 fl oz chilled can';
+        }
+
+        heroAddBtn.className = `inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm ${f.bgClass} ${f.onClass} rounded font-label text-label-lg uppercase tracking-wider transition-opacity duration-state-change hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary`;
+        heroAddBtn.querySelector('[data-design-text-token="label-lg"]').textContent = `Add ${activePack === 1 ? '1-Can' : activePack + '-Pack'} to Cart`;
+
+        can3D.setFlavor(f);
+        heroCanBar.className = `w-full h-1.5 ${f.bgClass} rounded-sm mb-gutter-md transition-colors duration-state-change`;
+        heroCanCode.textContent = `SKU: ${f.sku}`;
+        heroColorLabel.textContent = f.colorName;
+        heroColorLabel.className = `font-label text-label-sm uppercase ${f.textClass}`;
+
+        document.querySelectorAll('.hero-pack-btn').forEach(btn => {
+          const p = Number(btn.dataset.pack);
+          if (p === activePack) {
+            btn.className = `hero-pack-btn px-gutter-md py-gutter-xs rounded-full font-label text-label-sm uppercase ${f.bgClass} ${f.onClass} transition-colors duration-state-change`;
+          } else {
+            btn.className = 'hero-pack-btn px-gutter-md py-gutter-xs rounded-full font-label text-label-sm uppercase border border-outline-variant bg-surface-container-high text-on-surface hover:border-primary transition-colors duration-state-change';
+          }
+        });
+
+        renderSwatches();
+      }
+
+      function renderSwatches() {
+        swatchRow.innerHTML = FLAVORS.map(f => {
+          const isActive = f.id === activeFlavorId;
+          return `
+            <button
+              type="button"
+              data-swatch="${f.id}"
+              data-component-id="chip-with-icon"
+              data-component-type="chip"
+              data-component-variant="with-icon"
+              aria-pressed="${isActive}"
+              class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full font-label text-label-sm transition-colors duration-state-change ${isActive ? `${f.bgClass} ${f.onClass}` : 'bg-surface-container text-on-surface border border-outline-variant hover:border-primary'}"
+            >
+              <span class="w-2.5 h-2.5 rounded-full ${isActive ? 'bg-surface' : f.bgClass}" aria-hidden="true"></span>
+              <span data-design-text-token="label-sm">${f.name}</span>
+            </button>
+          `;
+        }).join('');
+
+        swatchRow.querySelectorAll('[data-swatch]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            activeFlavorId = btn.dataset.swatch;
+            renderHero();
+            renderGrid();
+          });
+        });
+      }
+
+      function renderGrid() {
+        const list = activeFilter === 'all' ? FLAVORS : FLAVORS.filter(f => f.lineup === activeFilter);
+        flavorGrid.innerHTML = list.map(f => {
+          const isSelected = f.id === activeFlavorId;
+          return `
+            <article
+              data-component-id="card-action"
+              data-component-type="card"
+              data-component-variant="action"
+              class="h-full bg-surface-container ${isSelected ? `border-2 ${f.borderClass}` : 'border border-outline-variant'} rounded-md p-gutter-md flex flex-col justify-between gap-gutter-md transition-colors duration-state-change"
+            >
+              <div class="flex flex-col gap-gutter-md">
+                <div class="w-full h-1 rounded-sm ${f.bgClass}"></div>
+                <div class="flex items-start justify-between gap-gutter-sm">
+                  <div>
+                    <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">${f.name}</h3>
+                    <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">${f.lineup} · ${f.sugar}</p>
+                  </div>
+                  <span data-design-text-token="mono-price" class="font-mono text-mono-price ${f.textClass} tabular-nums">$${f.prices[1].toFixed(2)}</span>
+                </div>
+
+                <div class="w-full aspect-[4/3] rounded-md overflow-hidden bg-surface-container-lowest">
+                  <img src="${f.img}" alt="Monster Energy ${f.name}" class="w-full h-full object-cover" />
+                </div>
+
+                <div class="grid grid-cols-3 gap-gutter-xs bg-surface-container-low p-gutter-sm rounded border border-outline-variant">
+                  <div class="flex flex-col">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">1-Can</span>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">$${f.prices[1].toFixed(2)}</span>
+                  </div>
+                  <div class="flex flex-col">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">4-Pack</span>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">$${f.prices[4].toFixed(2)}</span>
+                  </div>
+                  <div class="flex flex-col">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">24-Pack</span>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm ${f.textClass} tabular-nums">$${f.prices[24].toFixed(2)}</span>
+                  </div>
+                </div>
+              </div>
+
+              <footer class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+                <button type="button" data-preview="${f.id}" class="px-gutter-md py-gutter-xs bg-surface-container-high text-on-surface border border-outline-variant rounded font-label text-label-sm uppercase hover:border-primary transition-colors duration-state-change">
+                  <span data-design-text-token="label-sm">Spotlight</span>
+                </button>
+                <button type="button" data-quick-add="${f.id}" class="px-gutter-md py-gutter-xs ${f.bgClass} ${f.onClass} rounded font-label text-label-sm uppercase hover:opacity-90 transition-opacity duration-state-change">
+                  <span data-design-text-token="label-sm">+ Add 24-Pack</span>
+                </button>
+              </footer>
+            </article>
+          `;
+        }).join('');
+
+        flavorGrid.querySelectorAll('[data-preview]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            activeFlavorId = btn.dataset.preview;
+            renderHero();
+            renderGrid();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+        });
+
+        flavorGrid.querySelectorAll('[data-quick-add]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            addToCart(btn.dataset.quickAdd, 24);
+          });
+        });
+      }
+
+      function renderMatrix() {
+        matrixTbody.innerHTML = FLAVORS.map(f => {
+          const perCan = (f.prices[24] / 24).toFixed(2);
+          return `
+            <tr class="hover:bg-surface-container-high transition-colors duration-state-change">
+              <td class="px-gutter-md py-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="w-3 h-3 rounded-full ${f.bgClass} inline-block" aria-hidden="true"></span>
+                  <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">${f.name}</span>
+                </div>
+              </td>
+              <td class="px-gutter-md py-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">${f.lineup}</span>
+              </td>
+              <td class="px-gutter-md py-gutter-sm">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">$${f.prices[1].toFixed(2)}</span>
+              </td>
+              <td class="px-gutter-md py-gutter-sm">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">$${f.prices[4].toFixed(2)}</span>
+              </td>
+              <td class="px-gutter-md py-gutter-sm">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm ${f.textClass} tabular-nums">$${f.prices[24].toFixed(2)} ($${perCan}/ea)</span>
+              </td>
+              <td class="px-gutter-md py-gutter-sm">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">${f.sugar} · ${f.calories}</span>
+              </td>
+            </tr>
+          `;
+        }).join('');
+      }
+
+      function addToCart(flavorId, pack) {
+        const f = getFlavor(flavorId);
+        const existing = cart.find(item => item.flavorId === flavorId && item.pack === pack);
+        if (existing) {
+          existing.qty += 1;
+        } else {
+          cart.push({ flavorId, pack, qty: 1, name: f.name, price: f.prices[pack], bgClass: f.bgClass, textClass: f.textClass });
+        }
+        renderCart();
+        openCart();
+      }
+
+      function renderCart() {
+        const badge = document.getElementById('cart-count-badge');
+        const itemsEl = document.getElementById('cart-items');
+        const subtotalEl = document.getElementById('cart-subtotal');
+
+        const totalQty = cart.reduce((sum, i) => sum + i.qty, 0);
+        const totalAmt = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
+
+        badge.textContent = String(totalQty);
+        subtotalEl.textContent = `$${totalAmt.toFixed(2)}`;
+
+        if (cart.length === 0) {
+          itemsEl.innerHTML = '<p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Your cart is empty. Pick a flavor and pack size to get started.</p>';
+          return;
+        }
+
+        itemsEl.innerHTML = cart.map((item, idx) => `
+          <div class="bg-surface-container-high border border-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-2.5 h-8 rounded-sm ${item.bgClass}" aria-hidden="true"></span>
+              <div>
+                <p data-design-text-token="title-md" class="font-body text-title-md text-on-surface">${item.name}</p>
+                <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">${item.pack === 1 ? '1-Can' : item.pack + '-Pack'} · $${item.price.toFixed(2)}</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" data-dec="${idx}" class="w-8 h-8 rounded bg-surface-container border border-outline-variant text-on-surface font-mono text-mono-sm">-</button>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">${item.qty}</span>
+              <button type="button" data-inc="${idx}" class="w-8 h-8 rounded bg-surface-container border border-outline-variant text-on-surface font-mono text-mono-sm">+</button>
+            </div>
+          </div>
+        `).join('');
+
+        itemsEl.querySelectorAll('[data-dec]').forEach(b => {
+          b.addEventListener('click', () => {
+            const idx = Number(b.dataset.dec);
+            if (cart[idx].qty > 1) cart[idx].qty -= 1;
+            else cart.splice(idx, 1);
+            renderCart();
+          });
+        });
+
+        itemsEl.querySelectorAll('[data-inc]').forEach(b => {
+          b.addEventListener('click', () => {
+            const idx = Number(b.dataset.inc);
+            cart[idx].qty += 1;
+            renderCart();
+          });
+        });
+      }
+
+      function openCart() {
+        document.getElementById('cart-backdrop').hidden = false;
+        document.getElementById('cart-drawer').hidden = false;
+      }
+
+      function closeCart() {
+        document.getElementById('cart-backdrop').hidden = true;
+        document.getElementById('cart-drawer').hidden = true;
+      }
+
+      document.querySelectorAll('.hero-pack-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activePack = Number(btn.dataset.pack);
+          renderHero();
+        });
+      });
+
+      heroAddBtn.addEventListener('click', () => addToCart(activeFlavorId, activePack));
+      document.getElementById('open-cart-btn').addEventListener('click', openCart);
+      document.getElementById('close-cart-btn').addEventListener('click', closeCart);
+      document.getElementById('cart-backdrop').addEventListener('click', closeCart);
+
+      document.getElementById('add-variety-btn').addEventListener('click', () => {
+        const existing = cart.find(i => i.flavorId === 'variety');
+        if (existing) existing.qty += 1;
+        else cart.push({ flavorId: 'variety', pack: 24, qty: 1, name: '24-Can Variety Drop', price: 46.98, bgClass: 'bg-primary', textClass: 'text-primary' });
+        renderCart();
+        openCart();
+      });
+
+      document.querySelectorAll('.filter-chip').forEach(chip => {
+        chip.addEventListener('click', () => {
+          activeFilter = chip.dataset.filter;
+          document.querySelectorAll('.filter-chip').forEach(c => {
+            const active = c.dataset.filter === activeFilter;
+            c.setAttribute('aria-pressed', String(active));
+            c.className = active
+              ? 'filter-chip px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm uppercase tracking-wider transition-colors duration-state-change'
+              : 'filter-chip px-gutter-md py-gutter-xs rounded-full bg-surface-container text-on-surface border border-outline-variant font-label text-label-sm uppercase tracking-wider transition-colors duration-state-change hover:border-primary';
+          });
+          renderGrid();
+        });
+      });
+
+      renderHero();
+      renderGrid();
+      renderMatrix();
+      renderCart();
+    })();
+  </script>
+
+
+</body></html>

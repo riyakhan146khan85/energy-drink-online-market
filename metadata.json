@@ -1,0 +1,6 @@
+{
+  "name": "Monster Energy Storefront",
+  "description": "Interactive Monster Energy flavor and pack-size storefront featuring a 360-degree rotating can showcase, live pricing matrix, custom variety case builder, and slide-over cart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

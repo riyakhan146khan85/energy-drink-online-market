@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #b0f331;
+  --color-on-primary: #233600;
+  --color-primary-container: #95d600;
+  --color-on-primary-container: #1f2e00;
+  --color-secondary: #ffb86c;
+  --color-on-secondary: #492900;
+  --color-secondary-container: #ed9000;
+  --color-on-secondary-container: #2c1600;
+  --color-tertiary: #ffd4dd;
+  --color-on-tertiary: #65002e;
+  --color-tertiary-container: #ff4d8d;
+  --color-on-tertiary-container: #2b0012;
+  --color-error: #ffb4ab;
+  --color-on-error: #690005;
+
+  --color-background: #111411;
+  --color-on-background: #e1e3de;
+  --color-surface: #111411;
+  --color-surface-container-lowest: #0c0f0c;
+  --color-surface-container-low: #191c19;
+  --color-surface-container: #1d201d;
+  --color-surface-container-high: #282b27;
+  --color-surface-container-highest: #333632;
+  --color-on-surface: #e1e3de;
+  --color-on-surface-variant: #c2caaf;
+  --color-outline: #8c947b;
+  --color-outline-variant: #3a3f36;
+
+  --color-flavor-og: #95d600;
+  --color-on-flavor-og: #121f00;
+  --color-flavor-ultra: #e2e8f0;
+  --color-on-flavor-ultra: #111411;
+  --color-flavor-mango: #ff9e1b;
+  --color-on-flavor-mango: #2c1600;
+  --color-flavor-pipeline: #ff4d8d;
+  --color-on-flavor-pipeline: #2b0012;
+  --color-flavor-violet: #b57bff;
+  --color-on-flavor-violet: #1e0836;
+  --color-flavor-blue: #22d3ee;
+  --color-on-flavor-blue: #082026;
+  --color-flavor-rehab: #facc15;
+  --color-on-flavor-rehab: #241c00;
+
+  --font-display: "Chakra Petch", sans-serif;
+  --font-headline: "Chakra Petch", sans-serif;
+  --font-title: "Chakra Petch", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+  --font-label: "DM Sans", sans-serif;
+  --font-mono: "Space Mono", monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #111411;
+    color: #e1e3de;
+    font-family: "DM Sans", sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
